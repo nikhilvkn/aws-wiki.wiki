@@ -1,12 +1,16 @@
 Identity and Access Management [IAM]
-
 ```
-1) This service is not region based, it is a global service
-2) Each user in aws should have it's own Iam account
-3) One should complete two-factor authentication and everything for security purpose
-4) Iam components include - Users, Groups, Policies, Roles
-5) An Iam user can belong to multiple groups
-6) Never share Iam credentials with anyone
+1) this service is not region based, it is a global service
+2) each user in aws should have it's own Iam account
+3) one should complete two-factor authentication and everything for security purpose
+4) iam components include - Users, Groups, Policies, Roles
+5) an Iam user can belong to multiple groups
+6) never share Iam credentials with anyone
+7) roles are for machines
+8) users/ groups are for physical persons
+9) users/ groups and roles are across all regions
+10) follows least privilege principle - minimum permission to a user to perform a task
+11) iam federation - SAML standard 
 
 You are getting started with AWS and your manager wants things to remain simple yet secure. 
 He wants management of engineers to be easy, and not re-invent the wheel every time someone joins your company. What will you do?
