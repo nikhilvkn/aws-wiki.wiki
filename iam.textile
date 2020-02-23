@@ -12,7 +12,7 @@ Identity and Access Management [IAM]
 10) follows least privilege principle - minimum permission to a user to perform a task
 11) iam federation - SAML standard
 12) permissions are governed by policies
-13) policies are written ini JSON
+13) policies are written in JSON
 14) one iam role per application
 15) one iam user per physical person
 
