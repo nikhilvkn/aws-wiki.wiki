@@ -10,7 +10,11 @@ Identity and Access Management [IAM]
 8) users/ groups are for physical persons
 9) users/ groups and roles are across all regions
 10) follows least privilege principle - minimum permission to a user to perform a task
-11) iam federation - SAML standard 
+11) iam federation - SAML standard
+12) permissions are governed by policies
+13) policies are written ini JSON
+14) one iam role per application
+15) one iam user per physical person
 
 You are getting started with AWS and your manager wants things to remain simple yet secure. 
 He wants management of engineers to be easy, and not re-invent the wheel every time someone joins your company. What will you do?
