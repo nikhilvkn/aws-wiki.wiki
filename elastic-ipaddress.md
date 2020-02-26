@@ -9,6 +9,10 @@
    `aws ec2 allocate-address --domain vpc --address 203.0.113.3`
 
 ```
+EIP often reflect poor architectural decisions so max avoid using EIP. Instead of this we can use a public ipv4
+address and register a DNS name to it. Or we can use a load balancer and don't use a public ip
+```
+```
 We can choose if we want a public ip address to be assigned to an instance while bringing it up
 The main difference between EIP and public ip is that, public ip address is not static 
 public ip will change every time we stop/start or restart the instance
