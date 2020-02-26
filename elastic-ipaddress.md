@@ -6,5 +6,5 @@
 4) EIP will be charged if it is not associated with an ec2 instance
 5) There is a limit of 5 EIP per AWS region
 6) We can recover an EIP, which is released from our account
-   > aws ec2 allocate-address --domain vpc --address 203.0.113.3
+ > aws ec2 allocate-address --domain vpc --address 203.0.113.3
 
