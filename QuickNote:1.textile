@@ -32,4 +32,18 @@ VPC Peering:
 6) If we have 2 subnets in VPC A, then we can peer the resources in one subnet with VPC B and the other with VPC C
 7) We can configure a VPC peering connections to provide access to part of the CIDR block, a specific CIDR block (if the VPC has multiple CIDR blocks) or a specific instance within the peer VPC
 
+8) VPC Flow Log:
+1) This track the connection happening to our VPC/Subnet/ENI
+2) If Flow log is enabled for VPC, then by default it includes subnet and eni
+3) We can keep these logs in either S3 or CloudWatch
+
+
+AWS PrivateLink (VPC Endpoint Service):
+Direct Connect| Direct Connect Gateways:
+Customer Gateway| Virtual Private Gateway| Site too Site VPN:
+Egress Only Internet Gateway:
+VPN Cloud Hub:
+Transit Gateway: maintains a start topology and routes the traffic through route table
+
+
 
