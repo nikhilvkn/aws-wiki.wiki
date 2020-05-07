@@ -23,4 +23,13 @@ Security Groups:
 1) It operates in the instance level
 2) It is stateful, which means if inbound traffic is allowed, then outbound will be allowed by default
 
+VPC Peering:
+1) Both VPC's should have different CIDR blocks. Those CIDR blocks should not overlap each other
+2) Once peered, we need to edit the route table to make the communication possible
+3) We can peer VPC's in same account - multiple regions or from different AWS accounts also
+4) We can create a VPC peering connection between your own VPCs, or with a VPC in another AWS account. The VPCs can be in different regions (also known as an inter-region VPC peering connection)
+5) It is not transitive
+6) If we have 2 subnets in VPC A, then we can peer the resources in one subnet with VPC B and the other with VPC C
+7) We can configure a VPC peering connections to provide access to part of the CIDR block, a specific CIDR block (if the VPC has multiple CIDR blocks) or a specific instance within the peer VPC
+
 
