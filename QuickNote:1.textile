@@ -1,0 +1,26 @@
+VPC Networking:
+When a VPC is created, by default there will be a Route table and Network ACL associated with it. We can have 5
+vpc in a region
+
+NACL:
+1) Default have all traffic in and out allowed
+2) If we create a new NACL, all traffics will be denied - need to allow traffic explicitly
+3) It works in subnet level and is stateless, which means both inbound and outbound ports needs to defined properly
+4) In rules section, there is a rule with `*` - which defines, if none of the other rules matches, the this gets precedence 
+
+NAT Gateway:
+1) It resides in vpc public subnet
+2) If we want to allow machines in private subnet to get internet access, then needs to add a route to nat gateway
+3) It has high availability and is fully managed by AWS
+4) If we have 2 public subnets in a VPC, then it's good practise to add 2 NAT gateways from specific subnets
+5) Bandwidth is from 5 Gbps to 40 Gbps
+ 
+Routing Table:
+1) A routing table is created and assigned when creating a VPC
+2) We can create different routing table and attach to a subnet
+
+Security Groups:
+1) It operates in the instance level
+2) It is stateful, which means if inbound traffic is allowed, then outbound will be allowed by default
+
+
